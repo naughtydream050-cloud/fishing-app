@@ -1,4 +1,4 @@
-# Selected Post Candidate - 2026-11-29
+# Selected Post Candidate - 2026-11-30
 
 - selected: False
 - selected_candidate_id: 
@@ -7,17 +7,17 @@
 - source_urls: 0
 - research_freshness: stale_blocked
 - fallback_reason: selected_candidate_missing
-- selected_image_path: output/share-cards/2026-11-29-no-selected-candidate.png
+- selected_image_path: output/share-cards/2026-11-30-no-selected-candidate.png
 - rejected_reason_if_any: market_evidence_count_zero
 
 ## Selected Post Text
-これ探すの、毎回ちょっと負けてる気がする。
+これ、あるのは分かってるのに見つからないのが一番だるい。
 
-メモ
-スクショ
-カレンダー
-写真フォルダ
+メモにはありそう
+スクショにもありそう
+カレンダーにもありそう
 
-必要な情報が見つかりにくいやつ。
+でも今ほしいのはそこじゃなくて、
+一発で出てくる画面。
 
-スマホUIのアプリあったら普通に使う？
+スマホログみたいなの、実際使う？

@@ -1,4 +1,4 @@
-# Public Market Research - 2026-11-29
+# Public Market Research - 2026-11-30
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 競艇 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] j1 試合 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] タガノデュード (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] エキサイトバイオ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 棚橋 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ツエーゲン金沢 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] j3 試合 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 男子高生ミスターコン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] チャンピオンズカップ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 有馬記念 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] jr (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ps セール (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 開明墨汁 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 親 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 高校受験 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] キム・ナムギル (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] mステ スーパーライブ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 薛剣 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 神山拓弥 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 高橋純平 (https://trends.google.com/trending/rss?geo=JP)
