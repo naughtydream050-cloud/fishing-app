@@ -1,10 +1,10 @@
 # Threads Weekly PDCA Report
 
-Week of: 2026-11-23
+Week of: 2026-11-30
 
 Posts:
 - posted: 4
-- skipped: 184
+- skipped: 191
 - failed: 0
 
 Metrics:
