@@ -1,4 +1,4 @@
-# Selected Post Candidate - 2026-11-30
+# Selected Post Candidate - 2026-12-02
 
 - selected: False
 - selected_candidate_id: 
@@ -7,17 +7,15 @@
 - source_urls: 0
 - research_freshness: stale_blocked
 - fallback_reason: selected_candidate_missing
-- selected_image_path: output/share-cards/2026-11-30-no-selected-candidate.png
+- selected_image_path: output/share-cards/2026-12-02-no-selected-candidate.png
 - rejected_reason_if_any: market_evidence_count_zero
 
 ## Selected Post Text
-これ、あるのは分かってるのに見つからないのが一番だるい。
+「これどこだっけ」ってなってからが長い。
 
-メモにはありそう
-スクショにもありそう
-カレンダーにもありそう
+メモ見て、スクショ見て、
+結局カレンダーまで戻る。
 
-でも今ほしいのはそこじゃなくて、
-一発で出てくる画面。
+あとで見返したい時にこれやるの、地味にしんどい。
 
-スマホログみたいなの、実際使う？
+スマホログだけ開けば済むなら欲しい？

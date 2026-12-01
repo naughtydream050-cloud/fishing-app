@@ -1,4 +1,4 @@
-# Daily Niche UI Candidates - 2026-11-30
+# Daily Niche UI Candidates - 2026-12-02
 
 Selected: none
 Previous: receipt-payment-retrace
