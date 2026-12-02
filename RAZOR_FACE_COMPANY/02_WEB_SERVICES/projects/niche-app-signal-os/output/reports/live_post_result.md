@@ -1,4 +1,4 @@
-# Live Post Result - 2026-12-02
+# Live Post Result - 2026-12-03
 
 - status: blocked_by_post_source_audit
 - posting_attempted: False
@@ -7,18 +7,19 @@
 - post_url: 
 - target_handle: younengsaitoshaojie
 - selected_candidate_id: 
-- selected_image_path: output/share-cards/2026-12-02-no-selected-candidate.png
+- selected_image_path: output/share-cards/2026-12-03-no-selected-candidate.png
 - image_url_available: True
 
 ## Selected Post Text
-「これどこだっけ」ってなってからが長い。
+今のやり方で十分って分かってるんだけど、
+小さい不便だけは専用画面が欲しくなる時ある。
 
-メモ見て、スクショ見て、
-結局カレンダーまで戻る。
+メモ
+スクショ
+カレンダー
 
-あとで見返したい時にこれやるの、地味にしんどい。
-
-スマホログだけ開けば済むなら欲しい？
+このへんに散らばったこれを、
+一つのスマホログで見返せたらどう？
 
 ## Risks
 - market_evidence_count_zero
