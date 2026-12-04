@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-03
+# Public Market Research - 2026-12-04
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] ジェイソン ステイサム (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 石油 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] リヴァプール (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 날씨 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] バルサ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 天气 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 鈴木彩艶 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] chelsea vs palace (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 大阪市天気 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 竹俣紅 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] u-17サッカースペイン代表 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 佐藤龍之介 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] イギリス (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 太陽 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ぐるぐるナインティナイン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 小手伸也 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 12 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 募集停止 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 出場 停止 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 遭難 (https://trends.google.com/trending/rss?geo=JP)
