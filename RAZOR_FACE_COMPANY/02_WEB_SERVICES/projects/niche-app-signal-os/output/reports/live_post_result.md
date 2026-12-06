@@ -1,4 +1,4 @@
-# Live Post Result - 2026-12-05
+# Live Post Result - 2026-12-06
 
 - status: blocked_by_post_source_audit
 - posting_attempted: False
@@ -7,18 +7,21 @@
 - post_url: 
 - target_handle: younengsaitoshaojie
 - selected_candidate_id: 
-- selected_image_path: output/share-cards/2026-12-05-no-selected-candidate.png
+- selected_image_path: output/share-cards/2026-12-06-no-selected-candidate.png
 - image_url_available: True
 
 ## Selected Post Text
-ほしいのは多機能アプリじゃなくて、
-「これどこ？」にだけ強い画面かもしれない。
+あとで見返したい時、小さい不便で時間溶けない？
 
-メモ
-スクショ
-カレンダー
+ちゃんと残してるはずなのに、
+残し場所が毎回違う。
 
-このへんを横断して、スマホログにまとまってたら助かる？
+・メモ
+・スクショ
+・カレンダー
+・写真フォルダ
+
+スマホUIのアプリがあったら、今のやり方から乗り換える？
 
 ## Risks
 - market_evidence_count_zero
