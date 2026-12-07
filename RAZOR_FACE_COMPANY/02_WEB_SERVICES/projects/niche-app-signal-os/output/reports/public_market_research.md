@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-06
+# Public Market Research - 2026-12-07
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] ベガルタ仙台 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 伊達 みきお (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ショーンジェリー (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ラピスラズリステークス (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 長崎ヴェルカ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 阪神ジュベナイルフィリーズ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 有馬記念 ファン投票 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] マリノス (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] yoasobi 東京ドーム (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 三浦皇成 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 全日本空輸 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ファミリーヒストリー (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 銀河の一票 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] う ね の アナウンサー (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 8267 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] topix (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 銀河鉄道999 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 横浜キヤノンイーグルス (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] イオンモール熊本 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 鈴木豪太 (https://trends.google.com/trending/rss?geo=JP)
