@@ -11,8 +11,8 @@
   ],
   "summary": "Threads posting was evaluated through AUTO_POST, DRY_RUN, target, duplicate, post source audit, and secrets guards.",
   "scores": {
-    "auto_post": false,
-    "dry_run": true,
+    "auto_post": true,
+    "dry_run": false,
     "threads_auto_post_enabled": true
   },
   "risks": [
@@ -30,23 +30,23 @@
   "target_guard": "target_handle_ok",
   "live_preflight": {
     "gate_approved": true,
-    "auto_post": false,
+    "auto_post": true,
     "threads_auto_post_enabled": true,
-    "dry_run": true,
+    "dry_run": false,
     "target_handle": "younengsaitoshaojie",
     "expected_target_handle": "younengsaitoshaojie",
-    "content_hash": "a61c9cfc38b0f8dac753d09b72e4747276150f3ee1116f14624a454f4898f810",
+    "content_hash": "01b422b512d9e3b3d26de6ee5ecdf77b5356369ecead9f4df70e2a40273702bc",
     "duplicate": false,
     "missing_secrets": [],
     "selected_candidate": false,
     "post_source_audit_allowed": false,
     "image_url_available": true
   },
-  "log_entry": "{'date': '2026-12-08', 'created_at': '2026-12-08T10:53:01.933501+00:00', 'status': 'blocked_by_post_source_audit', 'auto_post': False, 'threads_auto_post_enabled': True, 'dry_run': True, 'thread_id': None, 'target_handle': '<THREADS_TARGET_HANDLE:redacted>', 'content_hash': 'a61c9cfc38b0f8dac753d09b72e4747276150f3ee1116f14624a454f4898f810', 'post_text': 'これ、探してる時点でもうちょっと負けてる。\\n\\nあとで見返したい時に\\nメモから探し始めて、\\nスクショまで見に行く流れ。\\n\\n必要な情報が見つかりにくいの、かなりあるあるだと思う。\\n\\nスマホUIのアプリなら使う？', 'alt_text': '候補のスマホアプリ画面', 'topic_tags': ['', 'ニッチアプリ'], 'candidate_id': '', 'selected_image_path': 'output/share-cards/2026-12-08-no-selected-candidate.png', 'image_url': 'https://raw.githubusercontent.com/naughtydream050-cloud/fishing-app/304e5bf634d4a01dfd4aa5db45095401ae76a03c/RAZOR_FACE_COMPANY/02_WEB_SERVICES/projects/niche-app-signal-os/output/share-cards/2026-12-08-no-selected-candidate.png', 'post_text_hash': '784ea634e028306882f75336a9ee8d2df4077bf136a9dc402ad9a5a8670971dd', 'pain_point_hash': '', 'source_urls_hash': '', 'research_freshness': 'stale_blocked', 'evidence_count': 0}",
+  "log_entry": "{'date': '2026-12-08', 'created_at': '2026-12-08T10:53:03.957675+00:00', 'status': 'blocked_by_post_source_audit', 'auto_post': True, 'threads_auto_post_enabled': True, 'dry_run': False, 'thread_id': None, 'target_handle': '<THREADS_TARGET_HANDLE:redacted>', 'content_hash': '01b422b512d9e3b3d26de6ee5ecdf77b5356369ecead9f4df70e2a40273702bc', 'post_text': 'これ、探してる時点でもうちょっと負けてる。\\n\\nあとで見返したい時に\\nメモから探し始めて、\\nスクショまで見に行く流れ。\\n\\n必要な情報が見つかりにくいの、かなりあるあるだと思う。\\n\\nスマホUIのアプリなら使う？', 'alt_text': '候補のスマホアプリ画面', 'topic_tags': ['', 'ニッチアプリ'], 'candidate_id': '', 'selected_image_path': 'output/share-cards/2026-12-08-no-selected-candidate.png', 'image_url': 'https://raw.githubusercontent.com/naughtydream050-cloud/fishing-app/30b9ff12312a66e269faf5b62f6ced632041ef82/RAZOR_FACE_COMPANY/02_WEB_SERVICES/projects/niche-app-signal-os/output/share-cards/2026-12-08-no-selected-candidate.png', 'post_text_hash': '784ea634e028306882f75336a9ee8d2df4077bf136a9dc402ad9a5a8670971dd', 'pain_point_hash': '', 'source_urls_hash': '', 'research_freshness': 'stale_blocked', 'evidence_count': 0}",
   "api_called": false,
   "live_post_result": {
     "date": "2026-12-08",
-    "created_at": "2026-12-08T10:53:01.933501+00:00",
+    "created_at": "2026-12-08T10:53:03.957675+00:00",
     "status": "blocked_by_post_source_audit",
     "posting_attempted": false,
     "api_called": false,
@@ -55,7 +55,7 @@
     "target_handle": "younengsaitoshaojie",
     "selected_candidate_id": "",
     "selected_image_path": "output/share-cards/2026-12-08-no-selected-candidate.png",
-    "image_url": "https://raw.githubusercontent.com/naughtydream050-cloud/fishing-app/304e5bf634d4a01dfd4aa5db45095401ae76a03c/RAZOR_FACE_COMPANY/02_WEB_SERVICES/projects/niche-app-signal-os/output/share-cards/2026-12-08-no-selected-candidate.png",
+    "image_url": "https://raw.githubusercontent.com/naughtydream050-cloud/fishing-app/30b9ff12312a66e269faf5b62f6ced632041ef82/RAZOR_FACE_COMPANY/02_WEB_SERVICES/projects/niche-app-signal-os/output/share-cards/2026-12-08-no-selected-candidate.png",
     "selected_post_text": "これ、探してる時点でもうちょっと負けてる。\n\nあとで見返したい時に\nメモから探し始めて、\nスクショまで見に行く流れ。\n\n必要な情報が見つかりにくいの、かなりあるあるだと思う。\n\nスマホUIのアプリなら使う？",
     "source_urls_hash": "",
     "pain_point_hash": "",
