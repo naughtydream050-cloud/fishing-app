@@ -1,4 +1,4 @@
-# Live Post Result - 2026-12-07
+# Live Post Result - 2026-12-08
 
 - status: blocked_by_post_source_audit
 - posting_attempted: False
@@ -7,21 +7,19 @@
 - post_url: 
 - target_handle: younengsaitoshaojie
 - selected_candidate_id: 
-- selected_image_path: output/share-cards/2026-12-07-no-selected-candidate.png
+- selected_image_path: output/share-cards/2026-12-08-no-selected-candidate.png
 - image_url_available: True
 
 ## Selected Post Text
-もしスマホログがあるなら、画面はこれくらいでいい。
+これ、探してる時点でもうちょっと負けてる。
 
-これ
-日付
-場所
-あとで見返すメモ
+あとで見返したい時に
+メモから探し始めて、
+スクショまで見に行く流れ。
 
-余計な分析とかはいらない。
-あとで見返したい時に迷わず開けるやつ。
+必要な情報が見つかりにくいの、かなりあるあるだと思う。
 
-こういう割り切ったアプリ、あり？
+スマホUIのアプリなら使う？
 
 ## Risks
 - market_evidence_count_zero
