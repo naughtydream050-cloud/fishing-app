@@ -1,4 +1,4 @@
-# Live Post Result - 2026-12-08
+# Live Post Result - 2026-12-09
 
 - status: blocked_by_post_source_audit
 - posting_attempted: False
@@ -7,19 +7,20 @@
 - post_url: 
 - target_handle: younengsaitoshaojie
 - selected_candidate_id: 
-- selected_image_path: output/share-cards/2026-12-08-no-selected-candidate.png
+- selected_image_path: output/share-cards/2026-12-09-no-selected-candidate.png
 - image_url_available: True
 
 ## Selected Post Text
-これ、探してる時点でもうちょっと負けてる。
+これ、あるのは分かってるのに見つからないのが一番だるい。
 
-あとで見返したい時に
-メモから探し始めて、
-スクショまで見に行く流れ。
+メモにはありそう
+スクショにもありそう
+カレンダーにもありそう
 
-必要な情報が見つかりにくいの、かなりあるあるだと思う。
+でも今ほしいのはそこじゃなくて、
+一発で出てくる画面。
 
-スマホUIのアプリなら使う？
+スマホログみたいなの、実際使う？
 
 ## Risks
 - market_evidence_count_zero

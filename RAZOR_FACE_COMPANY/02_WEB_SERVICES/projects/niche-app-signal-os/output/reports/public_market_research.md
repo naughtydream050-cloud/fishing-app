@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-08
+# Public Market Research - 2026-12-09
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 中谷潤人 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 唐沢寿明 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ブルーロック (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 坪井翔 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ちいかわ ウエハース エールカードコレクション (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 回転焼き (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 食中毒 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 打者 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] エフエヌエス歌謡祭第二夜 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 宝塚歌劇団 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] lisa (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 前野朋哉 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ホンダ・ステップワゴン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 狩野英孝 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 小林悠 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] サンガ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 高校生家族キャスト (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 香取慎吾 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 水沢林太郎 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 高校生家族 映画 (https://trends.google.com/trending/rss?geo=JP)
