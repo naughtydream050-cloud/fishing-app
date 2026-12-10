@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-09
+# Public Market Research - 2026-12-10
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] lisa (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 前野朋哉 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ホンダ・ステップワゴン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 狩野英孝 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 小林悠 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] サンガ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 高校生家族キャスト (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 香取慎吾 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 水沢林太郎 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 高校生家族 映画 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 水銀 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] うららかにめおと日和 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ロト6当選番号速報 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 小雪 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ホンダ 新社長 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 経済指標 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 貫地谷しほり (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] オタフク (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 松村邦洋 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 浦田俊輔 (https://trends.google.com/trending/rss?geo=JP)
