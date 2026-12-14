@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-13
+# Public Market Research - 2026-12-14
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 水曜どうでしょう (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 渡邊圭祐 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 田中碧 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] バカリズム ドラマ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 大泉洋 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] グランブルーファンタジー (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ミッドシップ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 武豊 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] アトレティコ 対 バレンシア (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 棚橋弘至 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 福原愛 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 登山 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ソフトバンク アップルウォッチ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] tee (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] イーロン マスク (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 山田真歩 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] porter (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] パンサー向井 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 卓球世界ランキング 男子 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ランクル250 ディーゼル (https://trends.google.com/trending/rss?geo=JP)
