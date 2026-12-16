@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "created_at": "2026-12-15T19:29:40.028883+00:00",
+  "created_at": "2026-12-16T11:43:03.361285+00:00",
   "status": "blocked_by_post_source_audit",
   "posting_attempted": false,
   "api_called": false,
@@ -9,8 +9,8 @@
   "target_handle": "younengsaitoshaojie",
   "selected_candidate_id": "",
   "selected_image_path": "output/share-cards/2026-12-16-no-selected-candidate.png",
-  "image_url": "https://raw.githubusercontent.com/naughtydream050-cloud/fishing-app/b77e867fc0c84145847648dfcc333e40c8620fbe/RAZOR_FACE_COMPANY/02_WEB_SERVICES/projects/niche-app-signal-os/output/share-cards/2026-12-16-no-selected-candidate.png",
-  "selected_post_text": "あとで見返したい時、小さい不便で時間溶けない？\n\nちゃんと残してるはずなのに、\n残し場所が毎回違う。\n\n・メモ\n・スクショ\n・カレンダー\n・写真フォルダ\n\nスマホUIのアプリがあったら、今のやり方から乗り換える？",
+  "image_url": "https://raw.githubusercontent.com/naughtydream050-cloud/fishing-app/a4e23cd7c8aba30c170973bcf5cc4a6e4f0553a2/RAZOR_FACE_COMPANY/02_WEB_SERVICES/projects/niche-app-signal-os/output/share-cards/2026-12-16-no-selected-candidate.png",
+  "selected_post_text": "これ、あるのは分かってるのに見つからないのが一番だるい。\n\nメモにはありそう\nスクショにもありそう\nカレンダーにもありそう\n\nでも今ほしいのはそこじゃなくて、\n一発で出てくる画面。\n\nスマホログみたいなの、実際使う？",
   "source_urls_hash": "",
   "pain_point_hash": "",
   "research_freshness": "stale_blocked",

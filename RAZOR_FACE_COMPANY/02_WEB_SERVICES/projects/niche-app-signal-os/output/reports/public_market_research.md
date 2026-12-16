@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 朝日奈央 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] カロナール (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 進撃の巨人 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 関東 雪予報 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 山川穂高トレード (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 和田アキ子 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 桑田真澄 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] グラコロ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 白銀の城 最強 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 宮城大弥 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 声優 結婚 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 華原 朋美 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 埼玉西武ライオンズ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 佐藤琢磨 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ガンバ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] レバンガ北海道 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] お見送り芸人しんいち (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 奨学 金 金利 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 水上由伸 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 蝶野正洋 (https://trends.google.com/trending/rss?geo=JP)
