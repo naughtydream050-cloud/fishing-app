@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-16
+# Public Market Research - 2026-12-17
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 声優 結婚 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 華原 朋美 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 埼玉西武ライオンズ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 佐藤琢磨 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ガンバ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] レバンガ北海道 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] お見送り芸人しんいち (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 奨学 金 金利 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 水上由伸 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 蝶野正洋 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 堤聖也 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 伊藤あおい (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] kbs歌謡祭 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 雨のちハレ女 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 自動車重量税 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ゴールキーパー (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 小岩ゴンドラ落下 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] トミー・エドマン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ボビーオロゴン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 東京ヤクルトスワローズ (https://trends.google.com/trending/rss?geo=JP)
