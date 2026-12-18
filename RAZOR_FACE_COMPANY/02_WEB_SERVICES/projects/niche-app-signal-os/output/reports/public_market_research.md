@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-17
+# Public Market Research - 2026-12-18
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 堤聖也 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 伊藤あおい (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] kbs歌謡祭 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 雨のちハレ女 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 自動車重量税 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ゴールキーパー (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 小岩ゴンドラ落下 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] トミー・エドマン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ボビーオロゴン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 東京ヤクルトスワローズ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ヒルナンデス (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ミン・ヒジン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ウォロディミル ゼレンスキー (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 日本レコード大賞 特別賞 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 水谷隼 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 詐欺罪 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 新婚さんいらっしゃい! (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ラブロフ外相 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ヴァイオリニスト (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 久本雅美 (https://trends.google.com/trending/rss?geo=JP)
