@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-18
+# Public Market Research - 2026-12-19
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] ヒルナンデス (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ミン・ヒジン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ウォロディミル ゼレンスキー (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 日本レコード大賞 特別賞 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 水谷隼 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 詐欺罪 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 新婚さんいらっしゃい! (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ラブロフ外相 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ヴァイオリニスト (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 久本雅美 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] アベンジャーズ/シークレットウォーズ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 教頭 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] グランパス (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 長崎 対 浦和 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 雫香 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 田口麗斗 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 株価 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] anthropic (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 名古屋 対 広島 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 水戸 対 fc東京 (https://trends.google.com/trending/rss?geo=JP)
