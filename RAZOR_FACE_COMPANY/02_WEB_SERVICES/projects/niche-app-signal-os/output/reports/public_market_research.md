@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-20
+# Public Market Research - 2026-12-21
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] フィットネス (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 弟子屈町 事件 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 習慣 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ネトフリ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] アタック25 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] snow man (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ウルトラマラソン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 新婚さんいらっしゃい (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] メシドラ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 市川市 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 製薬 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 大和証券 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 遺伝 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 北海道 三陸沖後発地震注意情報 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 桑木志帆 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 野田圭一 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 井上尚弥 キャリントン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 救急車 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 新型スペーシア (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 陸上自衛隊 伊丹駐屯地 (https://trends.google.com/trending/rss?geo=JP)
