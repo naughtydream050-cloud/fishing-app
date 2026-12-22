@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-21
+# Public Market Research - 2026-12-22
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 製薬 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 大和証券 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 遺伝 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 北海道 三陸沖後発地震注意情報 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 桑木志帆 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 野田圭一 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 井上尚弥 キャリントン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 救急車 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 新型スペーシア (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 陸上自衛隊 伊丹駐屯地 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ウマ 娘 メンテナンス (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] mersコロナウイルス (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 映画ちいかわ 人魚の島のひみつ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 習慣 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 2026年イスラエルとアメリカ合衆国によるイラン攻撃 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 関本賢太郎 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 受信料 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 佐藤哲夫 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] こども性暴力防止法 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 軽自動車 (https://trends.google.com/trending/rss?geo=JP)
