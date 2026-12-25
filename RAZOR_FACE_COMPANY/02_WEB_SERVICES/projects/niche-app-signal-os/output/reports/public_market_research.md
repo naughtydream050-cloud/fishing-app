@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-24
+# Public Market Research - 2026-12-25
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] アベンジャーズ/シークレット・ウォーズ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] sbs 歌謡大典 2026 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] kddi (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] デカキン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] apple 初売り (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 中日ドラゴンズ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] dazn (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ブラッサム 視聴 率 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ジュマンジ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] サム・アルトマン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 現代ビジネス (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 全固体電池 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 北浜琉星 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 安部敏樹 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] マイナポータル (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] デンソーエアリービーズ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 六本木ヒルズ (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 中部電力 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 本田風智 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] シウマイ弁当 (https://trends.google.com/trending/rss?geo=JP)
