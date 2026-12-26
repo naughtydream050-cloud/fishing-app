@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-25
+# Public Market Research - 2026-12-26
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 現代ビジネス (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 全固体電池 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 北浜琉星 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 安部敏樹 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] マイナポータル (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] デンソーエアリービーズ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 六本木ヒルズ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 中部電力 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 本田風智 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] シウマイ弁当 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] うどん札 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 千葉県警察 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 京成 線 脱線 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 手越祐也 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 中丸雄一 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] それsnow manにやらせて下さい (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 村重杏奈 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 木原龍一 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] npbジュニアトーナメント (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] イープラス (https://trends.google.com/trending/rss?geo=JP)
