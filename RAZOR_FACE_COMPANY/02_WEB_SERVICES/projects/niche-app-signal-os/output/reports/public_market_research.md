@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-26
+# Public Market Research - 2026-12-27
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] うどん札 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 千葉県警察 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 京成 線 脱線 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 手越祐也 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 中丸雄一 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] それsnow manにやらせて下さい (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 村重杏奈 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 木原龍一 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] npbジュニアトーナメント (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] イープラス (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 福原愛 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 製薬 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] a千葉 対 a東京 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 工藤慎作 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] icc (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 中山9レース (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 長嶋一茂 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 天皇杯 決勝 チケット (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 黒田勇樹 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ジェームズ アウト マン (https://trends.google.com/trending/rss?geo=JP)

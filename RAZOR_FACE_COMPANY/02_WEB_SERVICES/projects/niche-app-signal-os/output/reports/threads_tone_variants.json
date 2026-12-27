@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "candidate_id": "",
   "tone_id": "default_light_problem",
   "target_audience": "unclear",
-  "selected_variant_id": "05",
-  "selected_pattern_id": "exists_but_missing",
+  "selected_variant_id": "01",
+  "selected_pattern_id": "small_loss_confession",
   "variant_count": 10,
   "variants": [
     {
@@ -14,7 +14,7 @@
       "text": "これ探すの、毎回ちょっと負けてる気がする。\n\nメモ\nスクショ\nカレンダー\n写真フォルダ\n\n必要な情報が見つかりにくいやつ。\n\nスマホUIのアプリあったら普通に使う？",
       "tone_id": "default_light_problem",
       "tone_check_result": {
-        "passed": false,
+        "passed": true,
         "tone_id": "default_light_problem",
         "used_words": [
           "メモ"
@@ -22,7 +22,7 @@
         "used_avoid_words": [],
         "line_count": 7,
         "target_audience": "unclear",
-        "max_recent_similarity": 1.0
+        "max_recent_similarity": 0.206
       },
       "length": 82
     },
@@ -90,7 +90,7 @@
       "text": "これ、あるのは分かってるのに見つからないのが一番だるい。\n\nメモにはありそう\nスクショにもありそう\nカレンダーにもありそう\n\nでも今ほしいのはそこじゃなくて、\n一発で出てくる画面。\n\nスマホログみたいなの、実際使う？",
       "tone_id": "default_light_problem",
       "tone_check_result": {
-        "passed": true,
+        "passed": false,
         "tone_id": "default_light_problem",
         "used_words": [
           "メモ",
@@ -99,7 +99,7 @@
         "used_avoid_words": [],
         "line_count": 7,
         "target_audience": "unclear",
-        "max_recent_similarity": 0.115
+        "max_recent_similarity": 1.0
       },
       "length": 108
     },
@@ -118,7 +118,7 @@
         "used_avoid_words": [],
         "line_count": 8,
         "target_audience": "unclear",
-        "max_recent_similarity": 0.122
+        "max_recent_similarity": 0.1
       },
       "length": 106
     },
