@@ -1,4 +1,4 @@
-# Public Market Research - 2026-12-30
+# Public Market Research - 2026-12-31
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] 十勝毎日新聞 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ロナウジーニョ (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] meta (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 笹木 勇一郎 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 片山さつき (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 小林 麻央 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ヤン・ヒョンソク (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 青森県地震速報 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] アンメット (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 日本レコード大賞 タイム テーブル (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 久保井朝美 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 出川哲朗 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 筧美和子 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 松坂大輔 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] jr北海道 運休 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 岡山学芸館高校サッカー (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] ヒカキン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 山本アーセン (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 最 優秀 選手 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] キタムラ バッグ (https://trends.google.com/trending/rss?geo=JP)
