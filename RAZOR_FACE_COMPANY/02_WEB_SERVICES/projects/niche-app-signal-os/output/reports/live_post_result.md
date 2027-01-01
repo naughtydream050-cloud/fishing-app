@@ -1,4 +1,4 @@
-# Live Post Result - 2026-12-31
+# Live Post Result - 2027-01-01
 
 - status: blocked_by_post_source_audit
 - posting_attempted: False
@@ -7,19 +7,20 @@
 - post_url: 
 - target_handle: younengsaitoshaojie
 - selected_candidate_id: 
-- selected_image_path: output/share-cards/2026-12-31-no-selected-candidate.png
+- selected_image_path: output/share-cards/2027-01-01-no-selected-candidate.png
 - image_url_available: True
 
 ## Selected Post Text
-これ、探してる時点でもうちょっと負けてる。
+使う人、これ一回はあると思う。
 
-あとで見返したい時に
-メモから探し始めて、
-スクショまで見に行く流れ。
+これを探す
+見つからない
+別のアプリを開く
+また戻る
 
-必要な情報が見つかりにくいの、かなりあるあるだと思う。
+で、必要な情報が見つかりにくい。
 
-スマホUIのアプリなら使う？
+スマホUIのアプリ、使う？
 
 ## Risks
 - market_evidence_count_zero

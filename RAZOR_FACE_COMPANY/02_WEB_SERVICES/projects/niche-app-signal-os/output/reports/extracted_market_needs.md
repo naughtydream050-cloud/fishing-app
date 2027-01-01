@@ -1,4 +1,4 @@
-# Extracted Market Needs - 2026-12-31
+# Extracted Market Needs - 2027-01-01
 
 - signal_count: 10
 - candidate_count: 5
