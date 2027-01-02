@@ -1,4 +1,4 @@
-# Public Market Research - 2027-01-01
+# Public Market Research - 2027-01-02
 
 - research_freshness: fresh
 - signal_count: 10
@@ -6,13 +6,13 @@
 - fallback_reason: 
 
 ## Signals
-- [google_trends_jp] サンドウィッチマン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] リュジン (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 蒼井優 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 停電 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 佐藤あり紗 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ラルクアンシエル 紅白 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] ゾイド (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 工藤静香 おせち (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] 記事 (https://trends.google.com/trending/rss?geo=JP)
-- [google_trends_jp] sbs演技大賞 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] アダム・バック (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 宇垣美里 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 箱根 駅伝 メンバー 変更 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] シャーロック (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 自由契約 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] aie国際高等学校 サッカー 監督 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 藤森慎吾 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] dカード ポイント還元率 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] 藤井聡太 (https://trends.google.com/trending/rss?geo=JP)
+- [google_trends_jp] エクスプロイト キット (https://trends.google.com/trending/rss?geo=JP)
